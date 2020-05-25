@@ -1,1 +1,1 @@
-Welcome to the goldfundapi wiki!
+Welcome to GoldFund’s trader and developer documentation. These documents outline the trade functionality, market details, and APIs.
