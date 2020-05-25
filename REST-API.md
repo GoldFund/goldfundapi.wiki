@@ -8,15 +8,17 @@ The request URL needs to be determined by BASE and specific endpoint combination
 
 **2. Endpoint of the Interface**
 
-•	For the GET METHOD API, the endpoint needs to contain the query parameters string.
-•	All requests and responses are application/json content type.
-•	Unless otherwise stated, all timestamp parameters should be in milliseconds. e.g. 1544657962711
+* For the GET METHOD API, the endpoint needs to contain the query parameters string.
+
+* All requests and responses are application/json content type.
+
+* Unless otherwise stated, all timestamp parameters should be in milliseconds. e.g. 1544657962711
 
 **3. Parameters**
 
-For the GET, DELETE request, all query parameters need to be included in the request URL. (e.g. api/v1/ticker/price?symbol=ETH-BTC)
+* For the GET, DELETE request, all query parameters need to be included in the request URL. (e.g. api/v1/ticker/price?symbol=ETH-BTC)
 
-For the POST, PUT request, all query parameters need to be included in the request body with JSON. (e.g. {"symbol":"ETH-BTC"}). Do not include extra spaces in JSON strings.
+* For the POST, PUT request, all query parameters need to be included in the request body with JSON. (e.g. {"symbol":"ETH-BTC"}). Do not include extra spaces in JSON strings.
 
 **4. Errors**
 
