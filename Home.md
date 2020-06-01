@@ -7,3 +7,8 @@ GoldFund is a platform for assisting near term gold producers, and as a result, 
 GoldFund is affiliated with Gold explorers and developers.
 
 To view our GoldFund Exchange API, please select the function from the public functions on this page.
+
+GFUN tokens can also be traded on the following cryptocurrency exchanges:
+* Bytepowerx.com
+* p2pb2b.io
+* Catex.io
