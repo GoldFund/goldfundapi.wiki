@@ -2,4 +2,8 @@ Welcome to GoldFund’s trader and developer documentation. These documents outl
 
 GoldFund's cryptocurrency exchange trades gold as a physical commodity. Currently GFUN is paired to Gold. GFUN tokens can also be traded against BTC, ETH, AUD as well.
 
-GoldFund is a platform for assisting near term gold producers, and as a result, GoldFund receives a part of the mined Gold to trade on the GoldFund Exchange, and also, redeem physical gold at a discount to market from Gold that is returned from our production partners.
+GoldFund is a platform for assisting near term gold producers, and as a result, GoldFund receives a part of the mined Gold to trade on the GoldFund Exchange, and also, traders can redeem physical gold using the GFUN token at a discount to market from Gold that is returned from our production partners. 
+
+GoldFund is affiliated with Gold explorers and developers.
+
+To view our GoldFund Exchange API, please select the function from the public functions on this page.
