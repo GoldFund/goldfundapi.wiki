@@ -1,0 +1,1 @@
+Trade GFUN (Goldfund) tokens and Gold at https://exchange.goldfund.io
