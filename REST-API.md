@@ -2,7 +2,7 @@
 
 The REST API has endpoints for account and trade management as well as public tickers data.
 
-The base URL is https://ns1.goldfund.io/.
+The base URL is https://api.goldfund.io/.
 
 The request URL needs to be determined by BASE and specific endpoint combination.
 
