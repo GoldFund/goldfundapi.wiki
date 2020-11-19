@@ -2,6 +2,10 @@
 
 Latest price for a symbol or symbols.
 
+**BASE URL**
+
+https://api.goldfund.io
+
 **HTTP REQUEST**
 
 GET /api/v1/ticker/price
