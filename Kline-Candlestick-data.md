@@ -4,6 +4,10 @@ Kline/candlestick bars for a symbol. Klines are uniquely identified by their ope
 
 GET /api/v1/klines
 
+**BASE URL**
+
+https://api.goldfund.io
+
 **Example**
 
 GET /api/v1/klines
