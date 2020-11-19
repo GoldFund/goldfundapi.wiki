@@ -2,6 +2,10 @@
 
 24 hour rolling window price change statistics.
 
+**BASE URL**
+
+https://api.goldfund.io
+
 **HTTP REQUEST**
 
 GET /api/v1/ticker/24hr
