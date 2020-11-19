@@ -1,3 +1,7 @@
+**BASE URL**
+
+https://api.goldfund.io
+
 **HTTP REQUEST**
 
 GET /api/v1/orderbook
