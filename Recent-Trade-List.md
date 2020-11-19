@@ -2,6 +2,7 @@
 
 GET /api/v1/trades
 
+
 **Example**
 
 GET /api/v1/trades
