@@ -2,6 +2,9 @@
 
 GET /api/v1/trades
 
+**BASE URL**
+
+https://api.goldfund.io
 
 **Example**
 
