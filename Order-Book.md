@@ -8,7 +8,7 @@ GET /api/v1/orderbook
 
 **Example**
 
-GET /api/v1/orderbook
+GET https://api.goldfund.io/api/v1/orderbook?symbol=GFUN-AUD
 
 **Parameters**
 <table>
