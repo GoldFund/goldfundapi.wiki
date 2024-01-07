@@ -11,4 +11,4 @@ To view our GoldFund Exchange API, please select the function from the public fu
 GFUN tokens can also be traded on the following cryptocurrency exchanges:
 * Bytepowerx.com
 * Exchange.goldfund.io
-* Catex.io
+
