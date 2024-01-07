@@ -11,7 +11,7 @@ https://api.goldfund.io
 GET /api/v1/ticker/price
 
 Example
-GET /api/v1/ticker/price
+GET https://api.goldfund.io/api/v1/ticker/price?symbol=gfun-aud
 
 **Parameters**
 
